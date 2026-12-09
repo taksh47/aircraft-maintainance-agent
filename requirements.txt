@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+psutil
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-text-splitters
+chromadb
+sentence-transformers
+pypdf
+pdfplumber
+ollama
+numpy
+python-multipart

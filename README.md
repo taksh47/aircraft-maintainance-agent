@@ -367,7 +367,7 @@ mkdir -p vector-db
 
 ### Issue: Ollama connection error
 
-**Solution:**
+Solution:
 ```bash
 # Ensure Ollama is running
 ollama serve
@@ -375,34 +375,6 @@ ollama serve
 # In another terminal, pull model
 ollama pull google/gemma-2-2b-it
 ```
-
-### Issue: Slow performance with large PDFs
-
-**Solution:**
-- Reduce chunk size in `RecursiveCharacterTextSplitter`
-- Increase overlap less
-- Use fewer search results
-- Process manuals in smaller batches
-
-### Issue: Text truncation in display
-
-**Solution:**
-- Use Streamlit containers for long text
-- Enable text wrapping
-- Use expanders for detailed sections
-- Break into columns if needed
-
----
-
-## Performance Tips
-
-1. **First Load**: Initial PDF ingestion may take time due to embedding generation
-2. **Query Response**: Semantic search + LLM generation = 2-5 seconds typical
-3. **Multi-Agent Pipeline**: Full analysis = 10-15 seconds typical
-4. **Vector DB**: ChromaDB persists between sessions - no re-ingestion needed
-5. **Memory**: Keep 1-3 manuals per session for optimal performance
-
----
 
 ## Advanced Features
 
